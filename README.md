@@ -1,12 +1,27 @@
 # Advent Of Code
 
-Personal repository to store and record progress in the [Advent of Code](https://adventofcode.com)
+Personal repository to store and record progress in the [Advent of Code](https://adventofcode.com).
+
+## How to Run
+
+### 2026
+Run either `npm run part1` or `npm run part2` to trigger the run. It will detect the current day and year unless otherwise set in the `.env` file.
+
+### 2023 - 2025
+Use the `.env` file within each year directory to determine which day and part you would like to run. Use `npm start` to initialise the files and run the solution.
+
+### 2015 - 2022
+These can be run with your IDE's Python interpreter, or using the cli `python {filename}.py`.
 
 ## Results
 
-### 2025
+### 2026
 
 ?? :star:s - TypeScript
+
+### 2025
+
+17 :star:s - TypeScript
 
 1. :star: :star:
 2. :star: :star:
